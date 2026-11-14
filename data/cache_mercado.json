@@ -1,39 +1,21 @@
 {
-  "fecha": "2026-11-07",
-  "timestamp": "2026-11-07T02:34:05.883Z",
+  "fecha": "2026-11-14",
+  "timestamp": "2026-11-14T02:56:39.624Z",
   "precios": {
-    "MELI": 1510,
-    "SPOT": 603.01,
-    "AAPL": 342.37,
-    "MSFT": 530.61,
-    "NVDA": 186.64,
-    "DIS": 116.75,
-    "SPY": 735.29
+    "MELI": 1491.49,
+    "SPOT": 612.63,
+    "AAPL": 356.27,
+    "MSFT": 523.88,
+    "NVDA": 162.85,
+    "DIS": 118.97,
+    "SPY": 754.37
   },
   "noticias": {
-    "MELI": [
-      "MercadoLibre (MELI) Is Considered a Good Investment by Brokers: Is That True? - Yahoo Finance",
-      "What Is Behind The Move In MercadoLibre Stock? - Trefis"
-    ],
-    "SPOT": [
-      "Spotify Technology S.A. (SPOT) stock price, news, quote and history - Yahoo Finance UK",
-      "Spotify Technology SA (SPOT) Stock Up 4.6% but GF Value Says Ove - GuruFocus"
-    ],
-    "AAPL": [
-      "What Will Decide Apple Stock As Memory Costs Rise? - Trefis",
-      "Why the Democrat blue wave could be a good thing for Apple stock - Yahoo Finance"
-    ],
-    "MSFT": [
-      "Microsoft Corporation (MSFT) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
-      "Microsoft: The Selloff Proved Why It's Different - Seeking Alpha"
-    ],
-    "NVDA": [
-      "Nvidia stock oversold setup: Key levels after a 9% drop - Yahoo Finance",
-      "Nvidia Stock Rises on Dip-Buying: 3 Reasons to Be Optimistic - Barron's"
-    ],
-    "DIS": [
-      "Disney (DIS) Stock Looks Fairly Valued As Cash Flow Holds Up - Yahoo Finance",
-      "DIS Stock Ticks Higher Overnight: Disney Reportedly Weighs Thousands Of Job Cuts In Fresh Cost-Cutting Push Under Josh D’Amaro - Stocktwits"
-    ]
+    "MELI": [],
+    "SPOT": [],
+    "AAPL": [],
+    "MSFT": [],
+    "NVDA": [],
+    "DIS": []
   }
 }
