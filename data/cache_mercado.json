@@ -1,21 +1,39 @@
 {
-  "fecha": "2026-11-14",
-  "timestamp": "2026-11-14T02:56:39.624Z",
+  "fecha": "2026-11-21",
+  "timestamp": "2026-11-21T03:46:25.464Z",
   "precios": {
-    "MELI": 1491.49,
-    "SPOT": 612.63,
-    "AAPL": 356.27,
-    "MSFT": 523.88,
-    "NVDA": 162.85,
-    "DIS": 118.97,
-    "SPY": 754.37
+    "MELI": 1355,
+    "SPOT": 577.03,
+    "AAPL": 342.56,
+    "MSFT": 484.52,
+    "NVDA": 125.53,
+    "DIS": 117.98,
+    "SPY": 689.81
   },
   "noticias": {
-    "MELI": [],
-    "SPOT": [],
-    "AAPL": [],
-    "MSFT": [],
-    "NVDA": [],
-    "DIS": []
+    "MELI": [
+      "Should You Avoid MercadoLibre (MELI) Stock, Even Now That It's Near a 52-Week Low? - Yahoo Finance",
+      "Should You Avoid MercadoLibre (MELI) Stock, Even Now That It's Near a 52-Week Low? - The Motley Fool"
+    ],
+    "SPOT": [
+      "Intensifying AI rout wipes out Nasdaq's 2026 gains. Alphabet is a tech bright spot - CNBC",
+      "Gold Dec 26 (GC=F) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada"
+    ],
+    "AAPL": [
+      "Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance Australia",
+      "Apple Stock Polishes Breakout As Nvidia-Led AI Boom Gets Wake-Up Call - Investor's Business Daily"
+    ],
+    "MSFT": [
+      "Microsoft Corporation (MSFT) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
+      "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance UK"
+    ],
+    "NVDA": [
+      "Here's Why Nvidia Stock Crashed on Friday - Yahoo Finance",
+      "EXCLUSIVE: Nvidia's accounting is a focus of US SEC investigation, sources say - Reuters"
+    ],
+    "DIS": [
+      "Walt Disney director Robert Iger sells $39.5 million of DIS stock - Investing.com",
+      "Disney (DIS) Stock Looks Fully Priced Following Q4 Earnings Beat - Yahoo Finance"
+    ]
   }
 }

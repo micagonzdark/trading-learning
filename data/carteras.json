@@ -5,15 +5,41 @@
     "history": []
   },
   "agente": {
-    "cash": 812.77,
+    "cash": 811.65,
     "positions": [
       {
         "ticker": "NVDA",
         "shares": 1,
-        "avgPrice": 186.73
+        "avgPrice": 125.59
       }
     ],
     "history": [
+      {
+        "id": "ord_mwpv8ym2_6ja5",
+        "timestamp": "2026-11-21T03:46:25.466Z",
+        "ticker": "NVDA",
+        "type": "BUY",
+        "shares": 1,
+        "price": 125.53,
+        "executedPrice": 125.59,
+        "commission": 0.5,
+        "slippage": 0.06,
+        "totalCost": 126.09,
+        "reason": "Decisión simulada para entorno sin clave API."
+      },
+      {
+        "id": "ord_mwpv8ym1_1kme",
+        "timestamp": "2026-11-21T03:46:25.465Z",
+        "ticker": "NVDA",
+        "type": "SELL",
+        "shares": 1,
+        "price": 125.53,
+        "executedPrice": 125.47,
+        "commission": 0.5,
+        "slippage": 0.06,
+        "totalCost": 124.97,
+        "reason": "Stop-Loss automático: posición cayó 32.77% (límite regla: 15%)"
+      },
       {
         "id": "ord_mw5si0u4_mhy4",
         "timestamp": "2026-11-07T02:34:05.884Z",
