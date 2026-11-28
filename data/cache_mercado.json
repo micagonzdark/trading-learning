@@ -1,39 +1,39 @@
 {
-  "fecha": "2026-11-21",
-  "timestamp": "2026-11-21T03:46:25.464Z",
+  "fecha": "2026-11-28",
+  "timestamp": "2026-11-28T04:34:07.208Z",
   "precios": {
-    "MELI": 1355,
-    "SPOT": 577.03,
-    "AAPL": 342.56,
-    "MSFT": 484.52,
-    "NVDA": 125.53,
-    "DIS": 117.98,
-    "SPY": 689.81
+    "MELI": 1532.92,
+    "SPOT": 620.38,
+    "AAPL": 358.54,
+    "MSFT": 492.85,
+    "NVDA": 150.49,
+    "DIS": 127.24,
+    "SPY": 728.32
   },
   "noticias": {
     "MELI": [
-      "Should You Avoid MercadoLibre (MELI) Stock, Even Now That It's Near a 52-Week Low? - Yahoo Finance",
-      "Should You Avoid MercadoLibre (MELI) Stock, Even Now That It's Near a 52-Week Low? - The Motley Fool"
+      "What's Going on with MercadoLibre Shares on Friday? - Benzinga",
+      "Mercadolibre Stock Price Forecast. Should You Buy MELI? - StockInvest.us"
     ],
     "SPOT": [
-      "Intensifying AI rout wipes out Nasdaq's 2026 gains. Alphabet is a tech bright spot - CNBC",
-      "Gold Dec 26 (GC=F) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada"
+      "Spotify Technology Sa Stock Price Forecast. Should You Buy SPOT? - StockInvest.us",
+      "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco"
     ],
     "AAPL": [
-      "Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance Australia",
-      "Apple Stock Polishes Breakout As Nvidia-Led AI Boom Gets Wake-Up Call - Investor's Business Daily"
+      "Apple Stock Isn’t Just an Anti-AI Haven. It’s an All-Purpose Winner. - Barron's",
+      "Apple Inc. (AAPL) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada"
     ],
     "MSFT": [
-      "Microsoft Corporation (MSFT) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
-      "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance UK"
+      "Why Is Microsoft (MSFT) Down 7.6% Since Last Earnings Report? - Yahoo Finance",
+      "Can Microsoft Stock Sustain Margins as AI Data Center Spending Climbs? - The Globe and Mail"
     ],
     "NVDA": [
-      "Here's Why Nvidia Stock Crashed on Friday - Yahoo Finance",
-      "EXCLUSIVE: Nvidia's accounting is a focus of US SEC investigation, sources say - Reuters"
+      "NVIDIA Corporation (NVDA) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
+      "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027. - The Motley Fool"
     ],
     "DIS": [
-      "Walt Disney director Robert Iger sells $39.5 million of DIS stock - Investing.com",
-      "Disney (DIS) Stock Looks Fully Priced Following Q4 Earnings Beat - Yahoo Finance"
+      "Josh Brown lost a bet on Disney. It is now on his Best Stocks in the Market list - CNBC",
+      "DIS Stock Quote Price and Forecast - CNN"
     ]
   }
 }
