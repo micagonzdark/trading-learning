@@ -1,39 +1,39 @@
 {
-  "fecha": "2026-12-05",
-  "timestamp": "2026-12-05T04:05:51.740Z",
+  "fecha": "2026-12-12",
+  "timestamp": "2026-12-12T12:12:00.999Z",
   "precios": {
-    "MELI": 1479.54,
-    "SPOT": 630.52,
-    "AAPL": 345.87,
-    "MSFT": 450,
-    "NVDA": 138.81,
-    "DIS": 130.03,
-    "SPY": 728.08
+    "MELI": 1456.27,
+    "SPOT": 633.95,
+    "AAPL": 338.65,
+    "MSFT": 439.91,
+    "NVDA": 127.53,
+    "DIS": 131.7,
+    "SPY": 705.29
   },
   "noticias": {
     "MELI": [
-      "Why Is MercadoLibre (MELI) Down 2.2% Since Last Earnings Report? - Yahoo Finance",
-      "Home Depot vs. MercadoLibre: Which Stock Is a Better Buy for 2027? - The Motley Fool"
+      "MercadoLibre, Inc. (MELI) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
+      "Did a MercadoLibre insider buy MELI stock? Yes, a director bought about $5 million in shares - Nacionale"
     ],
     "SPOT": [
-      "1 Reason to Buy Spotify Stock - Yahoo Finance",
-      "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets? - BeInCrypto"
+      "SPOT Dec 2026 750.000 call (SPOT261218C00750000) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
+      "Layoffs Alert: How to Play SPOT Stock as Spotify Cuts Hundreds of Jobs - Barchart.com"
     ],
     "AAPL": [
-      "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push - Yahoo Finance",
-      "Own Apple Stock? What Should You Be Watching Now? - Trefis"
+      "Should You Buy Apple (AAPL) Stock? - US News Money",
+      "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027? - The Motley Fool"
     ],
     "MSFT": [
-      "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance Singapore",
-      "Microsoft Stock Plunges: What's Going On? - Benzinga"
+      "MSFT Stock Has the Most at Stake as OpenAI’s Sales Stall. Sam Altman Warned ‘Someone Is Going to Lose a Phenomenal Amount of Money’ on AI. - Barchart.com",
+      "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts - Yahoo Finance"
     ],
     "NVDA": [
-      "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week - Yahoo Finance",
-      "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts - Reuters"
+      "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - Nasdaq",
+      "Nvidia stock pops as chip sector attempts to rebound - Yahoo Finance"
     ],
     "DIS": [
-      "Here is What to Know Beyond Why The Walt Disney Company (DIS) is a Trending Stock - Yahoo Finance",
-      "Disney Stock Price Forecast. Should You Buy DIS? - StockInvest.us"
+      "Disney (DIS) Stock Forum and Discussion - Moomoo",
+      "d'Amico International Shipping (BIT:DIS) Stock Looks Reasonable On Current Earnings - Yahoo Finance"
     ]
   }
 }
