@@ -130,3 +130,17 @@ Historial de decisiones semanales tomadas por el modelo de IA y validadas por la
   3. **agente**: $939.18 USD
 
 ---
+
+### Corrida del 2026-12-19 
+- **Cotizaciones**: MELI: $1456.64, SPOT: $598.79, AAPL: $337.76, MSFT: $452.15, NVDA: $141.22, DIS: $129.12, SPY: $727.39
+
+
+- **Decisión del Agente**: COMPRAR 1 NVDA
+- **Resultado Validación**: RECHAZADA - Rechazada: Los límites de efectivo mínimo o exposición máxima por empresa impiden comprar incluso 1 acción de NVDA a $141.22 USD.
+- **Motivo del Modelo**: "Decisión simulada para entorno sin clave API."
+- **Valuación de Jugadores**:
+  1. **moises**: $1000.00 USD
+  2. **indice**: $963.00 USD
+  3. **agente**: $952.87 USD
+
+---

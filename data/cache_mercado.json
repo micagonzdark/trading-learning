@@ -1,39 +1,39 @@
 {
-  "fecha": "2026-12-12",
-  "timestamp": "2026-12-12T12:12:00.999Z",
+  "fecha": "2026-12-19",
+  "timestamp": "2026-12-19T02:00:53.401Z",
   "precios": {
-    "MELI": 1456.27,
-    "SPOT": 633.95,
-    "AAPL": 338.65,
-    "MSFT": 439.91,
-    "NVDA": 127.53,
-    "DIS": 131.7,
-    "SPY": 705.29
+    "MELI": 1456.64,
+    "SPOT": 598.79,
+    "AAPL": 337.76,
+    "MSFT": 452.15,
+    "NVDA": 141.22,
+    "DIS": 129.12,
+    "SPY": 727.39
   },
   "noticias": {
     "MELI": [
-      "MercadoLibre, Inc. (MELI) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
-      "Did a MercadoLibre insider buy MELI stock? Yes, a director bought about $5 million in shares - Nacionale"
+      "MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy. - Nasdaq",
+      "Buy MercadoLibre While The Market Is Distracted By AI - Seeking Alpha"
     ],
     "SPOT": [
-      "SPOT Dec 2026 750.000 call (SPOT261218C00750000) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
-      "Layoffs Alert: How to Play SPOT Stock as Spotify Cuts Hundreds of Jobs - Barchart.com"
+      "Spotify (SPOT) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
+      "Spotify Technology Sa Stock Price Forecast. Should You Buy SPOT? - StockInvest.us"
     ],
     "AAPL": [
-      "Should You Buy Apple (AAPL) Stock? - US News Money",
-      "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027? - The Motley Fool"
+      "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth - The Motley Fool",
+      "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal - Yahoo! Finance Canada"
     ],
     "MSFT": [
-      "MSFT Stock Has the Most at Stake as OpenAI’s Sales Stall. Sam Altman Warned ‘Someone Is Going to Lose a Phenomenal Amount of Money’ on AI. - Barchart.com",
-      "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts - Yahoo Finance"
+      "MSFT Stock In 2027: Is A Rebound To $625 Realistic? - Trefis",
+      "Microsoft: Buy The 24% Price Dip (NASDAQ:MSFT) - Seeking Alpha"
     ],
     "NVDA": [
-      "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - Nasdaq",
-      "Nvidia stock pops as chip sector attempts to rebound - Yahoo Finance"
+      "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+      "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - Nasdaq"
     ],
     "DIS": [
-      "Disney (DIS) Stock Forum and Discussion - Moomoo",
-      "d'Amico International Shipping (BIT:DIS) Stock Looks Reasonable On Current Earnings - Yahoo Finance"
+      "DIS Stock Quote Price and Forecast - CNN",
+      "Can Disney's Experiences Segment Keep Powering the Stock's Upside Run? - Nasdaq"
     ]
   }
 }
